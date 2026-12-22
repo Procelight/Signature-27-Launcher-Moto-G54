@@ -1,8 +1,6 @@
-# Signature-27-Launcher-Moto-G54
-Motorola Signature 27 Launcher for Moto G54 (Non-Rooted) — Tested on Android 17 AOSP. Independently built by Procelight.
-# Motorola Signature 27 Launcher
+# Motorola Signature 27 Launcher (Moto G54)
 
-A standalone port/build of the **Motorola Signature 27 Launcher** designed for **non-rooted** Android devices.
+A standalone port/build of the **Motorola Signature 27 Launcher** designed for **non-rooted** Android devices. Independently built by **Procelight**.
 
 ## 📱 Compatibility & Testing
 
@@ -18,9 +16,18 @@ A standalone port/build of the **Motorola Signature 27 Launcher** designed for *
 - Clean installation directly over your existing setup.
 - Built and maintained independently from scratch.
 
+## 📦 Releases
+
+### v1.0 — Initial Release
+- First public release of the **Motorola Signature 27 Launcher** for non-rooted devices.
+- Standard `.apk` installation—no Magisk, KernelSU, or custom recovery required.
+- Tested and verified on **Motorola Moto G54 5G (`cancunf`)** running **Android 17 AOSP**.
+
+👉 **[Download Latest Release (v1.0 APK)](https://github.com/procelight/Signature-27-Launcher-Moto-G54/releases/latest)**
+
 ## 🚀 Installation
 
-1. Go to the **Releases** section of this repository and download the latest `.apk` file.
+1. Go to the **[Releases](https://github.com/procelight/Signature-27-Launcher-Moto-G54/releases/latest)** page and download the latest `.apk` file.
 2. Open the downloaded `.apk` on your device.
 3. If prompted, enable **Install unknown apps** for your browser or file manager.
 4. Tap **Install**.
